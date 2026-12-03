@@ -418,9 +418,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
               <span>复制 7 折券 HQ66</span>
             </button>
             <a
-              href="/go.html?id=hq"
+              href="/go/huanqiuti"
               target="_blank"
-              rel="nofollow sponsored noopener noreferrer"
+              rel="nofollow noopener noreferrer"
               class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs transition-all flex items-center space-x-1.5 shadow-md active:scale-95"
             >
               <span>直达官网开通 →</span>
@@ -465,6 +465,47 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <!-- 4 列精选技术大卡片网格 -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
       
+      <!-- 卡片 0-A: 2026 支持 Antigravity（反重力）与 Gemini 的机场选型指南 (最新) -->
+      <article class="flex flex-col justify-between rounded-2xl overflow-hidden border-2 border-cyan-500/50 bg-white dark:bg-slate-900 hover:border-cyan-500 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group shadow-sm">
+        <div class="p-6">
+          <div class="flex items-center justify-between text-xs font-mono mb-3.5">
+            <span class="px-2.5 py-1 rounded-md bg-cyan-50 dark:bg-cyan-950/80 text-cyan-700 dark:text-cyan-300 font-semibold border border-cyan-200/60 dark:border-cyan-800/40">
+              AI 与 LLM 稳连
+            </span>
+            <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30">
+              ★ 实操指南
+            </span>
+          </div>
+
+          <h3 class="text-lg font-bold tracking-tight text-slate-900 dark:text-white group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors leading-snug">
+            <a href="/articles/2026-antigravity-fanzhongli-gemini-llm-jichang-wending-zhinan.html">
+              2026 支持 Antigravity（反重力）与 Gemini 的机场选型指南：LLM 工具稳连、端口分流与地区一致性实操
+            </a>
+          </h3>
+
+          <p class="mt-3 text-sm text-slate-700 dark:text-slate-300 line-clamp-3 leading-relaxed font-normal">
+            围绕“支持 antigravity 机场”“反重力机场推荐”“反重力适用机场”“llm梯子”“2026 机场推荐”“稳定机场推荐”“靠谱机场推荐”“2026 梯子推荐”展开，解析 AI 工具地区校验、长连接防超时与自检清单。
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-1.5">
+            <span class="text-xs font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-medium">#支持antigravity机场</span>
+            <span class="text-xs font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-medium">#LLM梯子</span>
+            <span class="text-xs font-mono px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-medium">#Gemini稳连</span>
+          </div>
+        </div>
+
+        <div class="p-6 pt-0 mt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-800/80">
+          <span class="text-xs font-mono text-slate-400">8 分钟精读 · 2026-12-03</span>
+          <a
+            href="/articles/2026-antigravity-fanzhongli-gemini-llm-jichang-wending-zhinan.html"
+            class="inline-flex items-center space-x-1 text-xs font-mono font-bold text-cyan-600 dark:text-cyan-400 group-hover:translate-x-0.5 transition-transform"
+          >
+            <span>阅读全文</span>
+            <span>→</span>
+          </a>
+        </div>
+      </article>
+
       <!-- 卡片 0: 2026 稳定机场推荐与 AI 办公稳连指南 (最新) -->
       <article class="flex flex-col justify-between rounded-2xl overflow-hidden border-2 border-cyan-500/50 bg-white dark:bg-slate-900 hover:border-cyan-500 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group shadow-sm">
         <div class="p-6">
@@ -843,6 +884,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
       <div class="mt-5 pt-4 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center gap-3 text-xs font-mono">
         <span class="text-slate-500 dark:text-slate-400">延伸阅读：</span>
+        <a href="/articles/2026-antigravity-fanzhongli-gemini-llm-jichang-wending-zhinan.html" class="text-blue-600 dark:text-cyan-400 hover:underline">Antigravity（反重力）与 Gemini 选型及端口分流实操</a>
+        <span class="text-slate-300 dark:text-slate-700">|</span>
         <a href="/posts/ai-internet-access-iepl-vs-normal-ladder-llm-streaming/" class="text-blue-600 dark:text-cyan-400 hover:underline">LLM 流式对话专线实测对比</a>
         <span class="text-slate-300 dark:text-slate-700">|</span>
         <a href="/articles/2026-ai-bangong-diannao-wending-jichang-zhinan.html" class="text-blue-600 dark:text-cyan-400 hover:underline">AI 办公桌面端稳连与防风控实操</a>

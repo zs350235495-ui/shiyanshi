@@ -49,12 +49,12 @@ TikTok 的风控不仅审计出口 IP 是否为纯净家庭宽带（Residential 
 ### 🏆 追求极致：环球梯高速企业专线集群
 全节点标配**双向物理 IEPL 专线**与高质量原生住宅 IP 落地。晚高峰 YouTube 4K/8K 视频吞吐常年保持在 120,000 Kbps 以上，进度条任意拖动零等待。Netflix、Disney+、巴哈姆特动画疯全绿秒开，支持 Apple TV、软路由与大屏电视多终端并发共享。
 
-👉 [<a href="/go.html?id=hq" target="_blank" rel="nofollow sponsored noopener noreferrer">开通环球梯影音专线方案 &rarr;</a>]
+👉 [<a href="/go/huanqiuti" target="_blank" rel="nofollow noopener noreferrer">开通环球梯影音专线方案 &rarr;</a>]
 
 ### 🎁 零成本尝鲜：拼好连（PingHaoLian）免费加速器
 如果您平时以国内视频为主，仅偶发性需要前往 YouTube 查阅教程、观看 1080P 短片或查资料，**拼好连**提供了零门槛的一键连接体验。无需折腾复杂的规则订阅，下载即用，是低成本尝鲜与学生党日常应急的明智选择。
 
-👉 [<a href="/go.html?id=phl" target="_blank" rel="nofollow sponsored noopener noreferrer">免费体验拼好连官方入口 &rarr;</a>]
+👉 [<a href="/go/pinghaolian" target="_blank" rel="nofollow noopener noreferrer">免费体验拼好连官方入口 &rarr;</a>]
 
 ---
 

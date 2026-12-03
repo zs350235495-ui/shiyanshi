@@ -18,7 +18,7 @@ badge: "热门实测"
 
 支持全平台终端一键接入，告别复杂节点导入，即刻开启免费高速冲浪体验。
 
-[立即访问拼好连官方入口 &rarr;](https://pinghaolian.cc/a/6urgqa32)
+<a href="/go/pinghaolian" target="_blank" rel="nofollow noopener noreferrer">立即访问拼好连官方入口 &rarr;</a>
 
 ---
 
@@ -73,7 +73,7 @@ badge: "热门实测"
 为了防止下载到仿冒的第三方挂马安装包，请务必严格按照官方正规流程操作：
 
 1. **通过官方权威入口获取正版客户端**：
-   认准拼好连官方推广入口：[https://pinghaolian.cc/a/6urgqa32](https://pinghaolian.cc/a/6urgqa32)，严禁在不知名的非正规第三方论坛下载二次打包的破解版，防止被注入恶意推广插件。
+   认准拼好连官方推广入口：<a href="/go/pinghaolian" target="_blank" rel="nofollow noopener noreferrer">立即前往拼好连官方正版入口</a>，严禁在不知名的非正规第三方论坛下载二次打包的破解版，防止被注入恶意推广插件。
 2. **客户端基础安装与权限放行**：
    安装过程中，当系统弹出“是否允许创建 VPN 配置（网络连接代理）”时，点击“允许”或“信任”。这是所有网络加速工具在系统底层建立加密通道的常规操作。
 3. **使用技巧：学会错峰与节点重选**：

@@ -15,6 +15,7 @@ export default defineConfig({
       lastmod: new Date(),
       customPages: [
         'https://netlabvpn.vip/articles/2026-ai-bangong-diannao-wending-jichang-zhinan.html',
+        'https://netlabvpn.vip/articles/2026-antigravity-fanzhongli-gemini-llm-jichang-wending-zhinan.html',
         'https://netlabvpn.vip/articles/2026-airport-ladder-streaming-guide.html',
         'https://netlabvpn.vip/articles/2026-airport-ladder-social-creator-guide.html',
         'https://netlabvpn.vip/articles/cross-border-protocol-benchmark-reality-hysteria2-tuic-2026',

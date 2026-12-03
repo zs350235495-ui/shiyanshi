@@ -60,7 +60,7 @@ badge: "双端互联"
 为了帮助大家在日常使用中将宽带吞吐与延迟压榨至极限，我们以目前主流的全平台代理客户端（如 Clash Verge Rev、Sing-box 以及 iOS 小火箭）为例，提供一套标准化配置指南：
 
 ### 步骤一：获取高可用优质专线订阅
-针对多设备无缝漫游需求，电脑梯子推荐通常优先考虑 v2rayN 机场推荐与 Clash Verge 机场推荐，而移动端在手机梯子推荐中则以 v2rayNG 机场推荐和 Hiddify 机场推荐最为常见。挑选好用的梯子推荐或好用机场推荐服务时，务必确认订阅链接支持多端统一分流规则。例如排名第一的 **<a href="/go.html?id=hq" target="_blank" rel="nofollow sponsored noopener noreferrer">环球梯 (HuanQiuTi)</a>**，在官网注册后使用独家 7 折优惠码 `HQ66` 即可低至 ¥8.40/月订阅极速专线，或者选购永久不限时的按量充值包。
+针对多设备无缝漫游需求，电脑梯子推荐通常优先考虑 v2rayN 机场推荐与 Clash Verge 机场推荐，而移动端在手机梯子推荐中则以 v2rayNG 机场推荐和 Hiddify 机场推荐最为常见。挑选好用的梯子推荐或好用机场推荐服务时，务必确认订阅链接支持多端统一分流规则。例如排名第一的 **<a href="/go/huanqiuti" target="_blank" rel="nofollow noopener noreferrer">环球梯 (HuanQiuTi)</a>**，在官网注册后使用独家 7 折优惠码 `HQ66` 即可低至 ¥8.40/月订阅极速专线，或者选购永久不限时的按量充值包。
 
 ### 步骤二：配置 Tun 虚拟网卡接管系统流量
 在 Clash Verge Rev 或 Sing-box 客户端中，务必开启 **Tun Mode（虚拟网卡接管）**。这样不仅能够加速普通的浏览器 HTTP/HTTPS 请求，还能全面接管桌面客户端软件（如 Cursor、Discord、Steam、Git 命令行工具等）的所有 UDP 与 TCP 通信。
@@ -128,9 +128,9 @@ dns:
 > - **超高质价比**：月付低至 ¥8.40 起，全节点 1.0x 真实倍率，更提供永久不限时按量计费随行包。
 > - **专属优惠券**：结算时输入官方 7 折优惠码 **`HQ66`** 即可尊享全网底价。
 >
-> 👉 <a href="/go.html?id=hq" target="_blank" rel="nofollow sponsored noopener noreferrer">立即直达环球梯官方注册入口</a>，秒速开启零阻力极速出海体验！
+> 👉 <a href="/go/huanqiuti" target="_blank" rel="nofollow noopener noreferrer">立即直达环球梯官方注册入口</a>，秒速开启零阻力极速出海体验！
 >
-> 💬 [点击直达官方在线客服](https://t.me/huanqiuti8899)，获取 1 对 1 专线接入指导与优惠解答！
+> 💬 [点击直达官方在线客服](https://t.me/swbl1100)，获取 1 对 1 专线接入指导与优惠解答！
 
 ---
 
