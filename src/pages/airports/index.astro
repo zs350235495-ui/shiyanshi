@@ -1107,7 +1107,7 @@ const airportList = [
 
 <BaseLayout
   title="专线机场 // 2026 优质专线机场实测与套餐推荐 · ANTIGRAVITY"
-  description="反重力网络实验室严选实测优质专线机场。现代 SaaS 仪表盘风横排矩阵，覆盖 IPLC 专线、平民月付与不限时按量流量包。"
+  description="反重力网络实验室严选2026 机场推荐、稳定机场推荐与靠谱机场推荐榜单。汇总支持 antigravity 机场、反重力机场推荐及反重力适用机场实测参数，覆盖适合 Gemini 等AI开发工具的 llm梯子、IPLC 纯物理专线、2026 梯子推荐、稳定梯子推荐、固定地区防风控及月付防跑路实测深度横向对比。"
 >
   <div class="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     
@@ -1278,7 +1278,7 @@ const airportList = [
     </div>
 
     <!-- 底部实测避坑与评选准则 -->
-    <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800/80">
+    <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800/80 mb-6">
       <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-2 flex items-center space-x-2">
         <span>🛡️ 反重力网络实测评选准则</span>
       </h3>
@@ -1294,6 +1294,34 @@ const airportList = [
         <div class="p-3 rounded-xl bg-white dark:bg-slate-800/50 border border-slate-200/70 dark:border-slate-800">
           <strong class="text-slate-800 dark:text-slate-200 block mb-1">3. 推荐主备双持组合</strong>
           建议选购主力 IEPL 专线搭配一份永久不过期的应急按量随行包，在海缆割接时从容应对。
+        </div>
+      </div>
+    </div>
+
+    <!-- Antigravity / Gemini / LLM 稳连科普小节（纯干货无推广） -->
+    <div class="p-6 rounded-2xl bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800">
+      <h2 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mb-2">
+        🤖 为什么 Antigravity（反重力）、Gemini 等 AI 开发与大模型工具容易出现账号地区受限、连接中断或风控校验？
+      </h2>
+      <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+        在评估<strong>支持 antigravity 机场</strong>、<strong>反重力机场推荐</strong>、<strong>反重力适用机场</strong>、<strong>llm梯子</strong>及<strong>2026 机场推荐</strong>、<strong>稳定机场推荐</strong>、<strong>靠谱机场推荐</strong>、<strong>2026 梯子推荐</strong>、<strong>稳定梯子推荐</strong>时，AI 工具报错通常并非单纯带宽不足，而是以下四个使用与链路因素所致：
+      </p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+        <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800">
+          <strong class="text-slate-900 dark:text-white block mb-1">1. 晚高峰（20:00—23:00）低丢包与持续连接稳健度</strong>
+          代码补全与大模型流式输出依赖长连接保活。晚高峰丢包率升高会导致流式回答中断或频繁报错，选型时应优先考察晚高峰低丢包与稳健度。
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800">
+          <strong class="text-slate-900 dark:text-white block mb-1">2. 固定 1 到 2 个常用支持地区的低延迟节点</strong>
+          短时间内在不同国家或地区节点间频繁跳变，易触发 Gemini、Antigravity 的地区受限或安全校验。建议固定 1 到 2 个常用支持地区的低延迟节点长期使用。
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800">
+          <strong class="text-slate-900 dark:text-white block mb-1">3. 理顺本地代理端口与国内外直连分流</strong>
+          电脑端同时运行多款代理工具或插件容易发生本地端口抢占与规则冲突。保持单一主用客户端并做好国内外直连分流，可避免认证回调与请求乱跳。
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800">
+          <strong class="text-slate-900 dark:text-white block mb-1">4. 坚持月付或短周期实测防跑路</strong>
+          远离明显违背线路成本的低价长周期套餐，优先以月付或短周期方案完成晚高峰与 AI 环境实测后再续费，降低跑路与不可用风险。
         </div>
       </div>
     </div>
