@@ -75,6 +75,26 @@ if (fs.existsSync(postsDistDir)) {
   }
 }
 
+// Dynamically scan dist/articles & public/articles so static HTML articles always reference the live CSS hash
+const publicArticlesDir = path.join(__dirname, 'public', 'articles');
+if (fs.existsSync(publicArticlesDir)) {
+  const pubEntries = fs.readdirSync(publicArticlesDir, { withFileTypes: true });
+  for (const entry of pubEntries) {
+    if (entry.isFile() && entry.name.endsWith('.html')) {
+      const pubHtmlPath = path.join(publicArticlesDir, entry.name);
+      const original = fs.readFileSync(pubHtmlPath, 'utf-8');
+      const updated = original.replace(/\/_astro\/index\.[^"']+\.css/g, `/_astro/${cssFileName}`);
+      if (updated !== original) {
+        fs.writeFileSync(pubHtmlPath, updated, 'utf-8');
+        const distCopyPath = path.join(distDir, 'articles', entry.name);
+        if (fs.existsSync(path.dirname(distCopyPath))) {
+          fs.writeFileSync(distCopyPath, updated, 'utf-8');
+        }
+      }
+    }
+  }
+}
+
 // Dynamically scan dist/articles for all article slugs & ensure .html files exist
 const articlesDistDir = path.join(distDir, 'articles');
 if (fs.existsSync(articlesDistDir)) {
@@ -93,6 +113,20 @@ if (fs.existsSync(articlesDistDir)) {
         // Ensure standalone .html file exists at dist/articles/${slug}.html
         const standaloneHtmlPath = path.join(articlesDistDir, `${slug}.html`);
         fs.writeFileSync(standaloneHtmlPath, articleHtml, 'utf-8');
+      }
+    } else if (entry.isFile() && entry.name.endsWith('.html')) {
+      const slug = entry.name.replace(/\.html$/, '');
+      if (!routesMap[`/articles/${slug}.html`]) {
+        const filePath = path.join(articlesDistDir, entry.name);
+        const articleHtml = fs.readFileSync(filePath, 'utf-8');
+        const syncedHtml = articleHtml.replace(/\/_astro\/index\.[^"']+\.css/g, `/_astro/${cssFileName}`);
+        if (syncedHtml !== articleHtml) {
+          fs.writeFileSync(filePath, syncedHtml, 'utf-8');
+        }
+        const viewId = `view-article-${slug}`;
+        viewsHtml += `\n<div id="${viewId}" class="hidden">${extractMain(syncedHtml)}</div>`;
+        routesMap[`/articles/${slug}`] = viewId;
+        routesMap[`/articles/${slug}.html`] = viewId;
       }
     }
   }
